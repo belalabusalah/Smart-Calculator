@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class GlobalIcon extends StatelessWidget {
-  final Icon? icon;
-  final Color? iconColor;
-  final double? iconSize;
-  final Function? onPressed;
+  final Icon icon;
+  final Color iconColor;
+  final double iconSize;
+  final VoidCallback onPressed;
 
   const GlobalIcon({
     required this.icon,
@@ -19,9 +19,9 @@ class GlobalIcon extends StatelessWidget {
   Widget build(BuildContext context) {
     return IconButton(
       color: iconColor,
-      iconSize: iconSize!.r,
-      onPressed: ()=>onPressed!(),
-      icon: icon!,
+      iconSize: iconSize.r,
+      onPressed: ()=>onPressed(),
+      icon: icon,
     );
   }
 }
