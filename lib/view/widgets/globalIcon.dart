@@ -20,7 +20,7 @@ class GlobalIcon extends StatelessWidget {
     return IconButton(
       color: iconColor,
       iconSize: iconSize.r,
-      onPressed: ()=>onPressed(),
+      onPressed: () => onPressed(),
       icon: icon,
     );
   }
